@@ -39317,5 +39317,12 @@
     "author": "XJain",
     "description": "Auto upload images to your Roim PicX instance - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "xjain03/roim-picx-uploader"
+  },
+  {
+    "id": "task-cockpit",
+    "name": "Tasks Cockpit",
+    "author": "David Feliciano",
+    "description": "A single, hand-orderable list of your vault tasks grouped by due date. Auto-aggregated, drag to reorder, auto-refreshed.",
+    "repo": "DevidCode/obsidian-tasks-cockpit"
   }
 ]
